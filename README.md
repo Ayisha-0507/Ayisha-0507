@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Ayisha 👋
+# Hi, I'm Ayisha 
 **B.Tech IT student building full-stack web apps, AI/computer vision systems, and cloud-ready backends**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Ayisha--0507-181717?style=for-the-badge&logo=github)](https://github.com/Ayisha-0507)
