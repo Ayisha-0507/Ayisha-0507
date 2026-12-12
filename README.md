@@ -4,7 +4,7 @@
 **B.Tech IT student building full-stack web apps, AI/computer vision systems, and cloud-ready backends**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Ayisha--0507-181717?style=for-the-badge&logo=github)](https://github.com/Ayisha-0507)
-[![Portfolio](https://img.shields.io/badge/Live%20Portfolio-Add%20Link-0f172a?style=for-the-badge)](https://your-portfolio-url.com)
+[![Portfolio](https://img.shields.io/badge/Live%20Portfolio-Add%20Link-0f172a?style=for-the-badge)](https://ayisha-0507.github.io/portfolio/)
 
 </div>
 
